@@ -1,0 +1,31 @@
+font.family: DejaVu Serif
+mathtext.fontset: cm
+font.size: 12
+
+figure.titlesize: 18
+figure.titleweight: bold
+figure.dpi: 300
+
+axes.titlesize: 14
+axes.titleweight: bold
+axes.labelsize: 12
+axes.titley: -0.08
+axes.titlepad: 0
+
+
+xtick.labelsize: 10
+ytick.labelsize: 10
+
+legend.fontsize: 11
+
+savefig.dpi: 300
+image.cmap: gray
+image.interpolation: nearest
+
+figure.constrained_layout.use: True
+figure.constrained_layout.w_pad: 0.05
+figure.constrained_layout.h_pad: 0.05
+figure.constrained_layout.wspace: 0.02
+figure.constrained_layout.hspace: 0.02
+
+savefig.bbox: tight
